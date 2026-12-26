@@ -1,0 +1,54 @@
+{
+  "homepage": {
+    "hero": {
+      "title": "StudyHub - Your Ultimate Study Companion",
+      "subtitle": "Organize, plan, and track your academic journey with our comprehensive study management platform",
+      "cta": "Start Planning Today"
+    },
+    "features": [
+      {
+        "title": "Smart Task Management",
+        "description": "Create, organize, and prioritize your study tasks with our intuitive interface"
+      },
+      {
+        "title": "Interactive Calendar",
+        "description": "Visualize your study schedule with weekly and monthly calendar views"
+      },
+      {
+        "title": "Progress Tracking",
+        "description": "Monitor your academic progress with detailed analytics and completion rates"
+      },
+      {
+        "title": "Priority System",
+        "description": "Color-coded priority levels help you focus on what matters most"
+      }
+    ]
+  },
+  "about": {
+    "title": "About StudyHub",
+    "content": "StudyHub is designed to empower students with the tools they need to succeed academically. Our platform combines modern technology with proven study methodologies to create an environment where learning thrives.",
+    "mission": "To make quality education accessible and organized for every student, regardless of their background or learning style."
+  },
+  "tips": [
+    {
+      "title": "Use the Pomodoro Technique",
+      "description": "Break your study sessions into 25-minute focused intervals followed by 5-minute breaks."
+    },
+    {
+      "title": "Prioritize High-Impact Tasks",
+      "description": "Focus on tasks that will have the greatest impact on your academic goals first."
+    },
+    {
+      "title": "Create a Consistent Schedule",
+      "description": "Establish regular study times to build productive habits and maintain momentum."
+    },
+    {
+      "title": "Review and Reflect",
+      "description": "Regularly review your progress and adjust your study plan based on what's working."
+    },
+    {
+      "title": "Take Care of Yourself",
+      "description": "Maintain a healthy balance with proper sleep, nutrition, and exercise for optimal learning."
+    }
+  ]
+}
